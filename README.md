@@ -12,7 +12,7 @@ It only works for whoever holds the PRESIONLAB private key.*
 
 1. En el programa, abre el área de PRESIONLAB. Sale un código QR.
 2. Con el celular, abre la página, escanea el QR y pon la llave privada de PRESIONLAB.
-3. Escribe en el programa el código que muestra el celular.
+3. Escribe en el programa los 8 números que muestra el celular. A los dos minutos se borran de la pantalla.
 
 ## Seguridad
 
